@@ -11,6 +11,7 @@
 
 - 📫 How to reach me **tusharmohanpuria2003@gmail.com**
 
+- 📄 Know about my experiences [https://tinyurl.com/Tushar-M](https://tinyurl.com/Tushar-M)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
