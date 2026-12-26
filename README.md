@@ -11,7 +11,6 @@
 
 - 📫 How to reach me [CLICK HERE](mailto:tusharmohanpuria2003@gmail.com)
 
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
