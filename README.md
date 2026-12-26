@@ -65,6 +65,13 @@ MongoDB, Express, React, Node.js<br>
 
 <br clear="left">
 
+## Activity
+
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1100px)" srcset="images/activity-phone.svg" width="400">
+  <img src="images/activity.svg" width="100%" alt="My public GitHub activity: how many contributions I made in the last 12 months, the weeks of the last three months drawn as hills over water at dusk, my longest streak in days, and the languages I use most. The figures are redrawn once a day.">
+</picture>
+
 ## At work
 
 I built the AI agent that answers maintenance calls and texts on a maintenance platform for US property managers, and I still lead its development. Four US property management companies use it every day. The code is private.
