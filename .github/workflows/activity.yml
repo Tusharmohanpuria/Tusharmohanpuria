@@ -1,0 +1,32 @@
+name: activity picture
+
+on:
+  schedule:
+    - cron: '47 21 * * *' # 21:47 UTC, 03:17 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: activity
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the pictures
+        run: node .github/activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE: ${{ github.repository_owner }}
+          VERSION: B # A: hills of the whole year, B: of the last three months
+      - name: Save them if the numbers changed
+        run: |
+          git add images/activity.svg images/activity-phone.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the activity picture'
+          git push
