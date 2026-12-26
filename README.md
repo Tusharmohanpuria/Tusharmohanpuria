@@ -1,25 +1,75 @@
-<h1 align="center">Hi 👋, I'm Tushar Mohanpuria</h1>
-<h3 align="center">A passionate Full Stack Developer and CyberSecurity Enthusiast from India, committed to creating secure and efficient digital solutions.</h3>
+<p><picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 850px) and (prefers-reduced-motion: reduce)" srcset="images/banner-phone-still.webp">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 850px)" srcset="images/banner-phone.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still.webp">
+  <img src="images/banner.webp" width="100%" alt="A terminal window over a painting of balanced boulders by the water at dusk. It says: Tushar Mohanpuria, full stack engineer in Hyderabad, India. At work: an AI agent that answers maintenance calls. In my own time: Compactster, an app in Rust.">
+</picture></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tusharmohanpuria&label=Profile%20views&color=0e75b6&style=flat" alt="tusharmohanpuria" /> </p>
+I'm **Tushar Mohanpuria**, a full stack engineer (SDE 2) at Anukta Infotech in Hyderabad, India. I build AI voice agents, React screens and backend services at work, and developer tools and games in my own time.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tusharmohanpuria&theme=onedark" alt="tusharmohanpuria" /></a> </p>
+## Projects
 
-- 🔭 I’m currently working on **SFT**
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="images/compactster.webp" width="600">
+  <img align="left" width="270" src="images/compactster.webp" alt="Compactster's green mascot above the words: 7.26 GB of games, now 4.27 GB. 2.99 GB back.">
+</picture>
 
-- 🌱 I’m currently learning **AI/ML, web3, CyberSecurity, Golang**
+### Compactster
 
-- 📫 How to reach me [CLICK HERE](mailto:tusharmohanpuria2003@gmail.com)
+Compresses games, apps and folders on Windows and Linux, so they take less space and still open as usual. In progress, not released yet.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+Rust, Svelte, TypeScript<br>
+[compactster.com](https://compactster.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.gtk.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" alt="gtk" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<br clear="left">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tusharmohanpuria&show_icons=true&locale=en&layout=compact&theme=dark" alt="tusharmohanpuria" /></p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="images/critterline.webp" width="600">
+  <img align="left" width="270" src="images/critterline.webp" alt="critterline's pixel art cat running beside the numbers it shows: context 13%, session $1.10.">
+</picture>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tusharmohanpuria&show_icons=true&locale=en&theme=dark" alt="tusharmohanpuria" /></p>
+### critterline
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tusharmohanpuria&theme=dark" alt="tusharmohanpuria" /></p>
+A status line for Claude Code. It shows context use, cost and plan limits, next to a small pet that reacts to what the agent is doing.
+
+Bash, for Windows, Linux and macOS<br>
+[Source](https://github.com/Tusharmohanpuria/critterline) and [live demo](https://critterline.tushar.cloud)
+
+<br clear="left">
+
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="images/handwrite2type.webp" width="600">
+  <img align="left" width="270" src="images/handwrite2type.webp" alt="HandWrite2Type's sheet with one empty box for each letter, and its pencil logo.">
+</picture>
+
+### HandWrite2Type
+
+Turns a scanned sheet of your handwriting into a font you can type with. My B.Tech project at IIIT Manipur.
+
+React, Express, MySQL, Flask, OpenCV<br>
+[React and Express source](https://github.com/Tusharmohanpuria/handwrite2type) and [video](https://youtu.be/4afRhcApeOw)
+
+<br clear="left">
+
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="images/library.webp" width="600">
+  <img align="left" width="270" src="images/library.webp" alt="Two books in the library catalog, and a phone scanning a QR code.">
+</picture>
+
+### Library Management System
+
+A library system for my college. Every book copy has a QR code, and students can check books out themselves.
+
+MongoDB, Express, React, Node.js<br>
+[Source](https://github.com/Tusharmohanpuria/Library-Management-System) and [video](https://www.youtube.com/watch?v=YOPJ7nz6FaA)
+
+<br clear="left">
+
+## At work
+
+I built the AI agent that answers maintenance calls and texts on a maintenance platform for US property managers, and I still lead its development. Four US property management companies use it every day. The code is private.
+
+## Contact
+
+[tusharmohanpuria2003@gmail.com](mailto:tusharmohanpuria2003@gmail.com)<br>
+[LinkedIn](https://www.linkedin.com/in/tushar-mohanpuria/)
